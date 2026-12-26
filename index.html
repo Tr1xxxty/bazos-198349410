@@ -3,183 +3,223 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Striekaná PUR pena izolácia – Trebišov a celé Slovensko</title>
-<meta name="description" content="Striekaná PUR pena izolácia pre strechy, podkrovia, podlahy a základy. Trebišov, celé Slovensko bez príplatku. Obhliadka a cenová ponuka zdarma.">
+<title>Striekaná PUR pena izolácia – Trebišov, celé Slovensko</title>
+<meta name="description" content="Striekaná (fúkaná) PUR pena izolácia. Zateplenie strechy, podkrovia, podlahy, základov, hál a drevostavieb. Trebišov a celé Slovensko bez príplatku. Cena: Dohodou.">
 <style>
-:root{--bg:#0c0e0d;--bg2:#161a18;--line:#2a312d;--txt:#eef2ec;--mut:#98a49b;--acc:#c8ff2e}
-*{box-sizing:border-box}
+*,*::before,*::after{box-sizing:border-box}
+:root{--bg:#0b0d0e;--p:#121617;--l:#242b2c;--a:#c6ff00;--t:#e9efee;--m:#8b9896}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--txt);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.45;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-.wrap{max-width:960px;margin:0 auto;padding:0 16px}
+body{margin:0;background:var(--bg);color:var(--t);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.wrap{max-width:1060px;margin:0 auto;padding:0 16px}
 a{color:inherit}
-.top{border-bottom:1px solid var(--line);background:#000}
-.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 16px;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mut)}
-.city{background:var(--acc);color:#0b0d0a;font-weight:800;padding:5px 10px;letter-spacing:.1em;white-space:nowrap}
-h1{font-size:clamp(1.75rem,7.4vw,3.5rem);line-height:1;margin:18px 0 10px;text-transform:uppercase;letter-spacing:-.025em;font-weight:900}
-h1 em{font-style:normal;color:var(--acc)}
-.sub{color:var(--mut);font-size:.95rem;margin:0 0 14px;max-width:34em}
-.price{display:flex;align-items:baseline;gap:12px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:9px 0;margin-bottom:14px}
-.price small{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mut)}
-.price b{font-size:clamp(1.6rem,6.5vw,2.5rem);font-weight:900;color:var(--acc);letter-spacing:-.02em;line-height:1}
-.price .free{font-size:.78rem;color:var(--mut);margin-left:auto;text-align:right;max-width:46%}
+h1,h2,h3{margin:0;font-weight:900;letter-spacing:-.02em;text-transform:uppercase;line-height:1.06}
+p{margin:0}
+.top{border-bottom:1px solid var(--l);background:#080a0b}
+.top-in{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 16px}
+.city{background:var(--a);color:#0b0d0e;font-weight:900;font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:7px 11px}
+.tel{display:inline-flex;align-items:center;min-height:48px;font-weight:900;font-size:16px;letter-spacing:.02em;text-decoration:none}
+.hero{padding:20px 0 24px;background:radial-gradient(120% 100% at 85% -20%,rgba(198,255,0,.16),transparent 62%)}
+.kicker{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--a);font-weight:800;margin-bottom:10px}
+h1{font-size:clamp(29px,8.2vw,58px)}
+h1 span{color:var(--a);display:block}
+.sub{margin-top:12px;color:#c3cfcd;font-size:15px;max-width:46ch}
+.sub strong{color:var(--t)}
+.price{display:flex;align-items:baseline;gap:12px;margin:16px 0;padding:10px 14px;background:var(--p);border:1px solid var(--l);border-left:5px solid var(--a)}
+.price i{font-style:normal;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--m)}
+.price b{font-size:clamp(24px,7vw,38px);font-weight:900;letter-spacing:-.02em;color:var(--a);line-height:1}
 .btns{display:grid;gap:10px}
-.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:14px 18px;font-weight:800;text-decoration:none;text-transform:uppercase;letter-spacing:.05em;font-size:1rem;border:2px solid var(--acc);border-radius:2px;cursor:pointer;font-family:inherit}
-.btn-call{background:var(--acc);color:#0b0d0a}
-.btn-wa{background:transparent;color:var(--acc)}
-.btn:active{transform:translateY(1px)}
-section{padding:26px 0;border-bottom:1px solid var(--line)}
-h2{font-size:clamp(1.25rem,5vw,2rem);text-transform:uppercase;font-weight:900;margin:0;letter-spacing:-.015em;line-height:1.05}
-h2 i{color:var(--acc);font-style:normal;font-size:.62em;vertical-align:super;margin-right:8px;letter-spacing:0}
-.lead{color:var(--mut);font-size:.9rem;margin:6px 0 0}
-.grid{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);margin-top:16px}
-.grid>div{background:var(--bg2);padding:15px 16px}
-.grid b{display:block;color:var(--acc);font-size:.7rem;letter-spacing:.18em;margin-bottom:5px;font-weight:800}
-.grid p{margin:0;font-size:.95rem}
-.why{display:grid;gap:10px;margin-top:16px}
-.why article{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;background:var(--bg2);border-left:3px solid var(--acc);padding:14px 16px}
-.why span{font-size:2rem;font-weight:900;color:var(--acc);line-height:.85;letter-spacing:-.05em}
-.why p{margin:0;font-size:.95rem}
-.why strong{display:block;text-transform:uppercase;letter-spacing:.03em;margin-bottom:3px}
-details{background:var(--bg2);border:1px solid var(--line);margin-top:10px}
-details[open]{border-color:var(--acc)}
-summary{padding:15px 16px;cursor:pointer;font-weight:800;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center;font-size:.95rem}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--acc);font-size:1.4rem;line-height:1;font-weight:900}
-details[open] summary::after{content:"–"}
-details p{margin:0;padding:0 16px 16px;color:var(--mut);font-size:.92rem}
-#order-box{background:#000;border-top:1px solid var(--line)}
-form{margin-top:16px;display:grid;gap:12px}
-label{display:block;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);font-weight:700}
-input,textarea{width:100%;margin-top:6px;background:var(--bg2);border:1px solid var(--line);color:var(--txt);font:inherit;font-size:1rem;padding:14px;border-radius:2px;min-height:50px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:56px;padding:12px 18px;font:900 16px/1.2 inherit;letter-spacing:.05em;text-transform:uppercase;text-decoration:none;border:2px solid var(--a);cursor:pointer;border-radius:0}
+.btn-call{background:var(--a);color:#0b0d0e}
+.btn-wa{background:transparent;color:var(--a)}
+.sec{padding:32px 0;border-top:1px solid var(--l)}
+h2{font-size:clamp(21px,5.4vw,34px);margin-bottom:8px}
+.lead{color:var(--m);font-size:14px;margin-bottom:18px;max-width:60ch}
+.grid{display:grid;gap:1px;background:var(--l);border:1px solid var(--l)}
+.card{background:#101415;padding:14px 15px}
+.card b{display:block;font-size:12px;font-weight:900;letter-spacing:.2em;color:var(--a);margin-bottom:6px}
+.card h3{font-size:15px;margin-bottom:4px}
+.card p{font-size:13.5px;color:var(--m);line-height:1.45}
+.why{display:grid;gap:1px;background:var(--l);border:1px solid var(--l)}
+.why-i{background:#101415;display:flex;gap:14px;padding:15px}
+.why-i span{font-size:30px;font-weight:900;line-height:.9;color:var(--a);letter-spacing:-.04em;min-width:52px}
+.why-i h3{font-size:15px;margin-bottom:4px}
+.why-i p{font-size:13.5px;color:var(--m);line-height:1.45}
+.q{border:1px solid var(--l);background:#101415;margin-bottom:8px}
+.q summary{display:flex;align-items:center;min-height:54px;padding:12px 14px;font-weight:800;font-size:15px;cursor:pointer;list-style:none}
+.q summary::-webkit-details-marker{display:none}
+.q summary::after{content:"+";margin-left:auto;color:var(--a);font-size:22px;font-weight:900;padding-left:12px}
+.q[open] summary::after{content:"–"}
+.q p{padding:0 14px 14px;color:var(--m);font-size:14px}
+form{display:grid;gap:12px;max-width:520px}
+label{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--m);font-weight:800;display:block;margin-bottom:5px}
+input,textarea{width:100%;background:#0e1112;border:1px solid var(--l);color:var(--t);font:inherit;padding:12px;min-height:48px;border-radius:0}
 textarea{min-height:96px;resize:vertical}
-input:focus,textarea:focus{outline:none;border-color:var(--acc);background:#1b211d}
-form .btn{margin-top:4px}
-.hint{font-size:.78rem;color:var(--mut);margin:0;text-align:center}
-footer{padding:22px 0 34px;font-size:.82rem;color:var(--mut);background:#000}
-footer a{color:var(--acc);text-decoration:none;border-bottom:1px solid rgba(200,255,46,.4)}
-footer p{margin:8px 0 0}
-@media(min-width:700px){
- .grid{grid-template-columns:1fr 1fr}
- .btns{grid-template-columns:1fr 1fr}
- h1{margin-top:26px}
+input:focus,textarea:focus{outline:none;border-color:var(--a)}
+footer{border-top:1px solid var(--l);background:#080a0b;padding:22px 0 30px}
+.foot{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;font-size:13px;color:var(--m)}
+.foot a{font-weight:800;text-decoration:none;color:var(--t);border-bottom:1px solid var(--l);padding-bottom:2px;min-height:32px;display:inline-flex;align-items:center}
+.foot a:hover{color:var(--a);border-color:var(--a)}
+@media(min-width:600px){
+.grid{grid-template-columns:1fr 1fr}
+.btns{grid-template-columns:1fr 1fr}
+.hero{padding:34px 0 36px}
+}
+@media(min-width:900px){
+.grid{grid-template-columns:repeat(3,1fr)}
 }
 </style>
 <meta name="robots" content="noindex, nofollow">
 </head>
 <body>
 
-<div class="top"><div class="wrap">
-  <span>Striekaná izolácia</span>
-  <span class="city">Trebišov · celé Slovensko</span>
-</div></div>
-
-<header class="wrap">
-  <h1>Striekaná <em>PUR</em> pena izolácia</h1>
-  <p class="sub">Zateplenie strechy, podkrovia, podlahy aj základov. Striekame celé Slovensko bez príplatku.</p>
-  <div class="price">
-    <small>Cena</small>
-    <b>Dohodou</b>
-    <span class="free">Obhliadka a cenová ponuka zdarma</span>
-  </div>
-  <div class="btns">
-    <a class="btn btn-call" href="tel:+421910174217">Zavolať 0910 174 217</a>
-    <a class="btn btn-wa" href="https://wa.me/421910174217" target="_blank" rel="noopener">Napísať na WhatsApp</a>
+<header class="top">
+  <div class="top-in">
+    <span class="city">Trebišov</span>
+    <a class="tel" href="tel:+421910174217">0910 174 217</a>
   </div>
 </header>
 
-<section class="wrap" id="ponuka">
-  <h2><i>01</i>Čo ponúkam</h2>
-  <p class="lead">Prémiová striekaná PUR pena izolácia pre novostavby aj rekonštrukcie.</p>
-  <div class="grid">
-    <div><b>Strecha a podkrovie</b><p>Zateplenie strechy a izolácia podkrovia rodinného domu.</p></div>
-    <div><b>Podlaha a základy</b><p>Izolácia podlahy a izolácia základov.</p></div>
-    <div><b>Plochá strecha a haly</b><p>Izolácia plochej strechy, výrobných hál a plechovej haly.</p></div>
-    <div><b>Drevostavby</b><p>Izolácia drevodomu a drevostavby.</p></div>
-    <div><b>Novostavby aj staršie domy</b><p>Nízkoenergetické a pasívne domy, rekonštrukcie starších domov.</p></div>
-    <div><b>Dotácie a poradenstvo</b><p>Poradíme vám so získaním dotácie na zateplenie podkrovia či suterénu.</p></div>
-  </div>
-</section>
-
-<section class="wrap">
-  <h2><i>02</i>Prečo si vybrať</h2>
-  <div class="why">
-    <article><span>01</span><div><strong>Celé Slovensko bez príplatku</strong><p>Striekame po celej SR – bez doplatku za vzdialenosť. Cenová ponuka, obhliadka aj poradenstvo sú nezáväzné a zdarma.</p></div></article>
-    <article><span>02</span><div><strong>Pena vyplní aj kritické miesta</strong><p>Striekaná izolácia dokonale vyplní kritické miesta a preruší tepelné mosty. Časom nesadá – drží si tvar aj izolačné vlastnosti. Mäkká pena dýcha, nevznikajú plesne.</p></div></article>
-    <article><span>03</span><div><strong>Rýchlosť: dom za jeden deň</strong><p>Profesionálny tím vám zateplí dom v priebehu jedného dňa. Nasledujúci deň už môžete strešný plášť uzavrieť a pokračovať v ďalších úpravách.</p></div></article>
-  </div>
-</section>
-
-<section class="wrap">
-  <h2><i>03</i>Časté otázky</h2>
-  <details>
-    <summary>Kde striekate izoláciu?</summary>
-    <p>Striekame celé Slovensko bez príplatku. Obhliadku, cenovú ponuku aj poradenstvo zabezpečujeme po celej SR nezáväzne a zdarma.</p>
-  </details>
-  <details>
-    <summary>Koľko trvá zateplenie domu?</summary>
-    <p>Profesionálny tím zateplí dom v priebehu jedného dňa. Nasledujúci deň môžete strešný plášť uzavrieť a pokračovať v ďalších stavebných úpravách.</p>
-  </details>
-  <details>
-    <summary>Je vhodná aj na rekonštrukciu staršieho domu?</summary>
-    <p>Áno. PUR izolácia je vhodná pre novostavby, nízkoenergetické a pasívne domy aj pre rekonštrukcie starších domov. Izoláciou podkrovia alebo zateplením strechy ovplyvníte náklady na vykurovanie a v lete získate príjemnú klímu v podkroví.</p>
-  </details>
-</section>
-
-<section id="order-box">
+<section class="hero">
   <div class="wrap">
-    <h2><i>04</i>Nezáväzná cenová ponuka</h2>
-    <p class="lead">Napíšte, čo potrebujete zatepliť. Správu odošleme cez WhatsApp.</p>
-    <form id="orderForm">
-      <label>Meno
-        <input id="fName" name="name" type="text" required placeholder="Vaše meno">
-      </label>
-      <label>Kontakt
-        <input id="fContact" name="contact" type="text" required placeholder="Telefón alebo e-mail">
-      </label>
-      <label>Popis zákazky
-        <textarea id="fDesc" name="desc" required placeholder="Napríklad: izolácia podkrovia rodinného domu, okres Trebišov"></textarea>
-      </label>
-      <button class="btn btn-call" type="submit">Odoslať cez WhatsApp</button>
-      <p class="hint">Alebo volajte priamo: <a href="tel:+421910174217">0910 174 217</a></p>
+    <p class="kicker">Prémiová striekaná izolácia · akcia</p>
+    <h1>Striekaná PUR <span>pena izolácia</span></h1>
+    <p class="sub">Zateplenie strechy, podkrovia, podlahy aj základov. Striekame <strong>celé Slovensko bez príplatku</strong> — Trebišov a celá SR.</p>
+    <div class="price"><i>Cena</i><b>Dohodou</b></div>
+    <div class="btns">
+      <a class="btn btn-call" href="tel:+421910174217">Zavolať 0910 174 217</a>
+      <a class="btn btn-wa" href="https://wa.me/421910174217">Napísať na WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="ponuka">
+  <div class="wrap">
+    <h2>Čo ponúkam</h2>
+    <p class="lead">Striekaná PUR pena na novostavbách aj pri rekonštrukciách starších domov. Pena dokonale vyplní kritické miesta a preruší tepelné mosty.</p>
+    <div class="grid">
+      <article class="card">
+        <b>01</b>
+        <h3>Izolácia podkrovia</h3>
+        <p>V lete príjemná klíma v podkroví, v zime nižšie náklady na vykurovanie.</p>
+      </article>
+      <article class="card">
+        <b>02</b>
+        <h3>Izolácia strechy</h3>
+        <p>Strešný plášť bez porúch, pena dýcha — nevznikajú plesne.</p>
+      </article>
+      <article class="card">
+        <b>03</b>
+        <h3>Izolácia plochej strechy</h3>
+        <p>Pena sa časom nesadá, drží si tvar aj izolačné vlastnosti.</p>
+      </article>
+      <article class="card">
+        <b>04</b>
+        <h3>Izolácia podlahy a základov</h3>
+        <p>Zateplenie suterénu, podlahy a základov striekanou izoláciou.</p>
+      </article>
+      <article class="card">
+        <b>05</b>
+        <h3>Novostavby aj rekonštrukcie</h3>
+        <p>Rodinné domy, nízkoenergetické a pasívne domy.</p>
+      </article>
+      <article class="card">
+        <b>06</b>
+        <h3>Haly a drevostavby</h3>
+        <p>Izolácia plechovej haly a izolácia drevostavby.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="vybrat">
+  <div class="wrap">
+    <h2>Prečo si vybrať</h2>
+    <p class="lead">Aplikácia je rýchla a cena jasná ešte pred začiatkom prác.</p>
+    <div class="why">
+      <div class="why-i">
+        <span>01</span>
+        <div>
+          <h3>Celé Slovensko bez príplatku</h3>
+          <p>Striekame po celej SR — doprava na zákazku nie je spoplatnená príplatkom.</p>
+        </div>
+      </div>
+      <div class="why-i">
+        <span>02</span>
+        <div>
+          <h3>Obhliadka a poradenstvo zdarma</h3>
+          <p>Cenová ponuka, obhliadka aj technické poradenstvo po celej SR nezáväzne a zdarma.</p>
+        </div>
+      </div>
+      <div class="why-i">
+        <span>03</span>
+        <div>
+          <h3>Hotovo za jeden deň</h3>
+          <p>Tím zateplí dom v priebehu jedného dňa, na druhý deň môžete strešný plášť uzavrieť.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="faq">
+  <div class="wrap">
+    <h2>Časté otázky</h2>
+    <details class="q">
+      <summary>Robíte izoláciu aj mimo Trebišova?</summary>
+      <p>Áno. Striekame celé Slovensko bez príplatku, obhliadka aj cenová ponuka sú možné po celej SR.</p>
+    </details>
+    <details class="q">
+      <summary>Koľko trvá zateplenie domu?</summary>
+      <p>Aplikácia penovej striekanej izolácie je rýchla — dom zateplíme v priebehu jedného dňa. Nasledujúci deň už môžete strešný plášť uzavrieť a pokračovať v ďalších stavebných úpravách.</p>
+    </details>
+    <details class="q">
+      <summary>Je obhliadka a cenová ponuka spoplatnená?</summary>
+      <p>Nie. Cenová ponuka, obhliadka aj poradenstvo po celej SR sú nezáväzné a zdarma.</p>
+    </details>
+  </div>
+</section>
+
+<section class="sec" id="order-box">
+  <div class="wrap">
+    <h2>Nezáväzná cenová ponuka</h2>
+    <p class="lead">Napíšte, čo potrebujete zaizolovať. Formulár pripraví správu a odošle ju na WhatsApp.</p>
+    <form id="obj">
+      <div>
+        <label for="meno">Meno</label>
+        <input id="meno" name="meno" type="text" autocomplete="name" placeholder="Vaše meno" required>
+      </div>
+      <div>
+        <label for="kontakt">Kontakt</label>
+        <input id="kontakt" name="kontakt" type="text" autocomplete="tel" placeholder="Telefón alebo e-mail" required>
+      </div>
+      <div>
+        <label for="popis">Popis zákazky</label>
+        <textarea id="popis" name="popis" placeholder="Napríklad: izolácia podkrovia rodinného domu, Trebišov" required></textarea>
+      </div>
+      <button class="btn btn-call" type="submit">Odoslať na WhatsApp</button>
     </form>
   </div>
 </section>
 
 <footer>
-  <div class="wrap">
-    <strong>Striekaná PUR pena izolácia · Trebišov a celé Slovensko</strong>
-    <p>Telefón: <a href="tel:+421910174217">0910 174 217</a> · WhatsApp: <a href="https://wa.me/421910174217" target="_blank" rel="noopener">0910 174 217</a></p>
-    <p><a href="https://sluzby.bazos.sk/inzerat/198349410/striekana-fukana-pur-izolacia-xl-akcia-cele-slovensko.php" target="_blank" rel="noopener">Povodny inzerat</a></p>
+  <div class="wrap foot">
+    <a href="tel:+421910174217">0910 174 217</a>
+    <a href="https://wa.me/421910174217">WhatsApp</a>
+    <a href="https://sluzby.bazos.sk/inzerat/198349410/striekana-fukana-pur-izolacia-xl-akcia-cele-slovensko.php">Povodny inzerat</a>
   </div>
 </footer>
 
 <script>
-document.getElementById('orderForm').addEventListener('submit',function(e){
+document.getElementById('obj').addEventListener('submit',function(e){
   e.preventDefault();
-  var n=document.getElementById('fName').value.trim();
-  var c=document.getElementById('fContact').value.trim();
-  var d=document.getElementById('fDesc').value.trim();
-  var t='Dobrý deň, mám záujem o striekanú PUR penu izoláciu.\n'
-    +'Meno: '+n+'\n'
-    +'Kontakt: '+c+'\n'
-    +'Popis zákazky: '+d;
-  window.open('https://wa.me/421910174217?text='+encodeURIComponent(t),'_blank');
+  var f=e.target;
+  var v=function(n){return f.elements[n].value.trim();};
+  var text='Dobrý deň, mám záujem o striekanú PUR penu izoláciu.'
+    +'\nMeno: '+v('meno')
+    +'\nKontakt: '+v('kontakt')
+    +'\nPopis zákazky: '+v('popis');
+  window.open('https://wa.me/421910174217?text='+encodeURIComponent(text),'_blank');
 });
 </script>
 </body>
 </html>
-```
-### Как устроен лендинг
-
-Страница сделана так, чтобы посетитель сразу понял, что предлагают, и мог быстро связаться.
-
-- **Первый экран без скролла** — заголовок «Striekaná PUR pena izolácia», город Trebišov и цена «Dohodou» видны сразу, рядом крупная кнопка «Zavolať 0910 174 217» и «Napísať na WhatsApp».
-- **Блок «Čo ponúkam»** — сетка из шести пунктов: от стропил и подвалов до плоских крыш и каркасных домов, всё по тексту объявления.
-- **Блок «Prečo si vybrať»** — три преимущества с крупными номерами: работа по всей Словакии без доплат, заполнение критических мест и скорость монтажа за один день.
-- **FAQ и форма** — раскрывающиеся ответы на частые вопросы и форма, которая собирает имя, контакт и описание заказа, затем открывает WhatsApp с готовым текстом.
-- **Футер** — контакты и ссылка на оригинальное объявление.
-
-Тёмный графитовый фон, кислотно-зелёные акценты и плотная сетка создают индустриальный характер, а телефон и WhatsApp продублированы в нескольких местах.
----
-
-**Optimization Tip:** Вы можете заменить примеры в полях формы (`placeholder`) на свои типичные заказы, чтобы посетителям было проще ориентироваться.
